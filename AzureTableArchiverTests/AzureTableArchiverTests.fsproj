@@ -10,6 +10,8 @@
 
   <ItemGroup>
     <Compile Include="BackupTests.fs" />
+    <Compile Include="BackupPaginationTests.fs" />
+    <Compile Include="BackupMemoryTests.fs" />
     <Compile Include="EntitySerializationTests.fs" />
     <Compile Include="Main.fs" />
   </ItemGroup>
