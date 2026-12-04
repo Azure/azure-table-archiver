@@ -53,7 +53,9 @@ module Backup =
                             System.IO.Directory.CreateDirectory(System.IO.Path.Combine(filePath, tableName, entity.PartitionKey)) |> ignore
                             do! System.IO.File.WriteAllTextAsync(filename, entity.ToJson()) |> Async.AwaitTask
                         if not <| isNull queryResult.ContinuationToken then
-                            do! queryAndWrite queryResult.ContinuationToken
+                            // Tail-call the next page rather than retaining one
+                            // async completion continuation for every query page.
+                            return! queryAndWrite queryResult.ContinuationToken
                     }
                 do! queryAndWrite null
             }
