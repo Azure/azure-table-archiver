@@ -1,10 +1,10 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
-        <TargetFrameworks>net5.0;netstandard2.1</TargetFrameworks>
+        <TargetFrameworks>netstandard2.1</TargetFrameworks>
         <RootNamespace>AzureTableArchiver</RootNamespace>
         <Authors>Dave Curylo</Authors>
-        <Copyright>2021 Dave Curylo</Copyright>
+        <Copyright>2021 Dave Curylo, 2021-2026 Microsoft</Copyright>
         <PackageProjectUrl>https://github.com/Azure/azure-table-archiver</PackageProjectUrl>
         <Description>Library to archive, backup, and restore StorageAccount and CosmosDB tables to Blob Containers.</Description>
         <RepositoryUrl>https://github.com/Azure/azure-table-archiver</RepositoryUrl>
